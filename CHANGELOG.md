@@ -1,3 +1,12 @@
+## [4.0.17](https://github.com/admiralcloud/ac-sqs/compare/v4.0.16..v4.0.17) (2026-11-29 14:18:18)
+
+
+### Chores
+
+
+* **App:** Updated packages | MP | [f9e21688a6e323a285e5c05b6fdab6dc3d2eecf4](https://github.com/admiralcloud/ac-sqs/commit/f9e21688a6e323a285e5c05b6fdab6dc3d2eecf4)    
+Updated packages  
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 ## [4.0.16](https://github.com/admiralcloud/ac-sqs/compare/v4.0.15..v4.0.16) (2026-10-16 15:06:50)
 
 
